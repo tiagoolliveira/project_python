@@ -1,0 +1,12 @@
+from time import sleep
+
+casa = float(input('qual o valor da casa R$? ' ))
+salario = float(input('qual o valor do seu salário ' ))
+anos = float(input('quantos anos deseja pagar o imovel? ' ))
+prestação = casa / (anos * 12)
+minimo = salario * 30 /100
+print(f"para pagar uma casa de {casa} em {anos} anos")
+print(f"A prestação ficará {minimo}")
+#print('para pagar uma casa de {:.2f} em {:.2f} anos'.format(casa, anos) end(' '))
+#print('a prestação ficará {:.2f}'.format(minimo))
+

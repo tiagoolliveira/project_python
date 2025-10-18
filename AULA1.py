@@ -1,0 +1,6 @@
+n1 = int(input('escrva o primeiro numero intero'))
+n2 = int(input('escreva o segundo numero inteiro'))
+n3 = int(input("escreva o terceiro numero inteiro"))
+soma = (n1 + n2 + n3)
+#print('resultado da soma'. format (soma))
+print('resultado da soma é', (soma))

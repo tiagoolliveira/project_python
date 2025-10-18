@@ -1,0 +1,57 @@
+agenda = {}  # Dicionário, não lista
+print("-=" * 20)
+
+def adicionar_contato():
+    nome = input('Adicione nome do contato: ')
+    telefone = input('Digite o número do telefone: ')
+    agenda[nome] = {'telefone': telefone}
+    print(f"Contato {nome} salvo com sucesso!")
+
+def editar_contato():
+    nome = input('Nome do contato que deseja editar: ')
+    if nome in agenda:
+        telefone = input('Digite um novo número: ')
+        agenda[nome]['telefone'] = telefone  # Corrigido
+        print(f"Contato {nome} editado com sucesso!")
+    else:
+        print("Contato não encontrado!")
+
+def excluir_contato():
+    nome = input('Digite o contato que deseja excluir: ')
+    if nome in agenda:
+        del agenda[nome]  # Corrigido - deleta o contato, não a função
+        print('Contato excluído com sucesso!')
+    else:
+        print("Contato não encontrado!")
+
+def listar_contatos():
+    if agenda:
+        print("\n--- CONTATOS ---")
+        for nome, info in agenda.items():
+            print(f"Nome: {nome} - Telefone: {info['telefone']}")
+    else:
+        print("Agenda vazia!")
+
+while True:
+    print("\n" + "-=" * 20)
+    print("1 - Adicionar contato")
+    print("2 - Editar contato") 
+    print("3 - Excluir contato")
+    print("4 - Listar contatos")
+    print("5 - Sair")
+    
+    opcao = input("Escolha uma opção: ")
+    
+    if opcao == '1':
+        adicionar_contato()
+    elif opcao == '2':
+        editar_contato()
+    elif opcao == '3':
+        excluir_contato()
+    elif opcao == '4':
+        listar_contatos()
+    elif opcao == '5':
+        print("Saindo da agenda...")
+        break
+    else:
+        print("Opção inválida. Por favor, escolha uma opção válida.")

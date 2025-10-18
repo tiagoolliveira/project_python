@@ -1,0 +1,3 @@
+n1 = str(input('digite o seu nome completo')).strip()
+nome = (n1.split())
+print(nome[0])

@@ -1,0 +1,7 @@
+distância = float(input('qual a distância da sua viagem'))
+print('você esta prestea comecar sua viagem {}km!'.format(distância))
+if distância <=200:
+    preço = distância * 0.50
+else:
+    preço = distância * 0.45
+print('e o preço da sua passagem será de R${:.2f}'.format(preço))

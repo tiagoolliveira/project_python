@@ -1,0 +1,6 @@
+vel = float(input('qual a sua velocidade'))
+
+if vel > 80:
+    print('voce foi multado')
+print('tenha um bom dia! dirija com seguran')
+
